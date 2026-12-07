@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.9
+opencv-python>=4.8
+tqdm>=4.66
+notebook>=7.0

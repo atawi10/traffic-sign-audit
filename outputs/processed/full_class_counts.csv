@@ -1,0 +1,44 @@
+ClassId,n_images,sign_name,selected
+2,2250,Speed limit (50km/h),True
+1,2220,Speed limit (30km/h),False
+13,2160,Yield,False
+12,2100,Priority road,False
+38,2070,Keep right,False
+10,2010,No passing for vehicles over 3.5 metric tons,False
+4,1980,Speed limit (70km/h),False
+5,1860,Speed limit (80km/h),False
+25,1500,Road work,True
+9,1470,No passing,False
+7,1440,Speed limit (100km/h),False
+3,1410,Speed limit (60km/h),False
+8,1410,Speed limit (120km/h),False
+11,1320,Right-of-way at the next intersection,False
+18,1200,General caution,False
+35,1200,Ahead only,False
+17,1110,No entry,True
+14,780,Stop,True
+31,780,Wild animals crossing,False
+33,689,Turn right ahead,False
+15,630,No vehicles,False
+26,600,Traffic signals,False
+28,540,Children crossing,False
+23,510,Slippery road,False
+30,450,Beware of ice/snow,False
+34,420,Turn left ahead,False
+6,420,End of speed limit (80km/h),False
+16,420,Vehicles over 3.5 metric tons prohibited,False
+22,390,Bumpy road,False
+36,390,Go straight or right,False
+40,360,Roundabout mandatory,False
+20,360,Dangerous curve to the right,False
+21,330,Double curve,False
+39,300,Keep left,False
+29,270,Bicycles crossing,False
+24,270,Road narrows on the right,False
+42,240,End of no passing by vehicles over 3.5 metric tons,False
+32,240,End of all speed and passing limits,False
+27,240,Pedestrians,True
+41,240,End of no passing,False
+0,210,Speed limit (20km/h),True
+19,210,Dangerous curve to the left,False
+37,210,Go straight or left,False

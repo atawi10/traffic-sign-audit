@@ -1,0 +1,7 @@
+ClassId,sign_name,P5,P10,P20,rank_P5,rank_P10,rank_P20
+0,Speed limit (20km/h),2.9,7.6,23.3,5,6,5
+2,Speed limit (50km/h),10.6,22.8,44.6,3,3,3
+14,Stop,3.6,7.8,21.6,4,5,6
+17,No entry,22.6,43.2,69.6,1,1,1
+25,Road work,13.8,28.6,52.6,2,2,2
+27,Pedestrians,0.4,13.3,29.6,6,4,4

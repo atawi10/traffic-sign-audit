@@ -1,0 +1,7 @@
+ClassId,sign_name,n_sampled,width_median,brightness_mean,brightness_median,contrast_mean,contrast_median,sharpness_median,flag_rate_pct
+0,Speed limit (20km/h),210,45.5,121.11,125.78,47.99,45.06,2287.79,7.62
+2,Speed limit (50km/h),500,39.0,102.79,93.24,45.01,45.61,2686.01,22.8
+14,Stop,500,56.0,106.97,105.0,51.96,53.72,2075.3,7.8
+17,No entry,500,34.0,82.66,74.09,40.17,38.65,1621.15,43.2
+25,Road work,500,52.0,82.78,76.69,38.35,35.24,1046.34,28.6
+27,Pedestrians,240,50.0,81.42,82.92,46.73,50.72,1407.18,13.33
